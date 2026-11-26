@@ -18,43 +18,43 @@
       <Filter>debug_logging</Filter>
     </ClCompile>
     <ClCompile Include="..\Mouse.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\Keyboard.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\Window.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\WindowClass.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\WinError.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="ColorClassTest.cpp">
       <Filter>graphics</Filter>
     </ClCompile>
     <ClCompile Include="..\Graphics.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\DeviceRemovedError.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\DirectXError.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\DXDebugInfoManager.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\dxerr.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\ErrorWithCode.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="..\Error.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -73,11 +73,11 @@
     <Filter Include="window_manipulating">
       <UniqueIdentifier>{ea428487-76a1-4121-8a5f-c104b998775e}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Исходные файлы">
-      <UniqueIdentifier>{54bc212b-9176-4c29-b4c3-26f9d120e36d}</UniqueIdentifier>
-    </Filter>
     <Filter Include="graphics">
       <UniqueIdentifier>{bafa10c3-ddd7-4812-9aec-7a02fcbde8e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources">
+      <UniqueIdentifier>{54bc212b-9176-4c29-b4c3-26f9d120e36d}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

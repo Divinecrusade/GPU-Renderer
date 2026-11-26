@@ -1,282 +1,282 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Исходные файлы">
+    <Filter Include="Sources">
       <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
       <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
     </Filter>
-    <Filter Include="Файлы заголовков">
+    <Filter Include="Sources\debug">
+      <UniqueIdentifier>{e448d5f0-be6f-4854-a4b9-dd833bfa0879}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources\exception">
+      <UniqueIdentifier>{6110764f-44f1-4068-95f4-8069e7de67b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources\window">
+      <UniqueIdentifier>{45eb12b7-0e94-45a6-8795-901190ee8e7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources\input">
+      <UniqueIdentifier>{c1f05fc8-32fe-41c2-bc61-794174bbc64b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources\bindable">
+      <UniqueIdentifier>{fdf03dd0-b010-4483-acd7-4617538b0b71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sources\drawable">
+      <UniqueIdentifier>{43144997-ff0e-49e0-b632-aed0b1cba0d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers">
       <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
       <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
     </Filter>
-    <Filter Include="Файлы ресурсов">
+    <Filter Include="Headers\debug">
+      <UniqueIdentifier>{8701a874-62ab-4a79-8162-5f12545239b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\exception">
+      <UniqueIdentifier>{812524fc-6c03-4515-8810-07dbe6875225}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\input">
+      <UniqueIdentifier>{3c18b508-bc1d-46b0-bbe6-32db21a72c8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\window">
+      <UniqueIdentifier>{249c4e5e-e2c9-4d65-9edb-f3cb3485b09c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\lib">
+      <UniqueIdentifier>{f7062b9c-55a9-488f-96fd-7dad95cd05e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\bindable">
+      <UniqueIdentifier>{3b01433a-9f14-4f77-9a12-e150b0efe89c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headers\drawable">
+      <UniqueIdentifier>{ee05aaff-5501-4fa0-8e37-d56d49da4636}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="Исходные файлы\debug">
-      <UniqueIdentifier>{e448d5f0-be6f-4854-a4b9-dd833bfa0879}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\exception">
-      <UniqueIdentifier>{6110764f-44f1-4068-95f4-8069e7de67b4}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\window">
-      <UniqueIdentifier>{45eb12b7-0e94-45a6-8795-901190ee8e7b}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\input">
-      <UniqueIdentifier>{c1f05fc8-32fe-41c2-bc61-794174bbc64b}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\debug">
-      <UniqueIdentifier>{8701a874-62ab-4a79-8162-5f12545239b7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\exception">
-      <UniqueIdentifier>{812524fc-6c03-4515-8810-07dbe6875225}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\input">
-      <UniqueIdentifier>{3c18b508-bc1d-46b0-bbe6-32db21a72c8a}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\window">
-      <UniqueIdentifier>{249c4e5e-e2c9-4d65-9edb-f3cb3485b09c}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\lib">
-      <UniqueIdentifier>{f7062b9c-55a9-488f-96fd-7dad95cd05e7}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Шейдеры">
+    <Filter Include="Shaders">
       <UniqueIdentifier>{526fec0d-475e-4af2-ad21-6a287480d312}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\bindable">
-      <UniqueIdentifier>{3b01433a-9f14-4f77-9a12-e150b0efe89c}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\bindable">
-      <UniqueIdentifier>{fdf03dd0-b010-4483-acd7-4617538b0b71}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Файлы заголовков\drawable">
-      <UniqueIdentifier>{ee05aaff-5501-4fa0-8e37-d56d49da4636}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Исходные файлы\drawable">
-      <UniqueIdentifier>{43144997-ff0e-49e0-b632-aed0b1cba0d6}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="WinMain.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="WinError.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="Console.cpp">
-      <Filter>Исходные файлы\debug</Filter>
+      <Filter>Sources\debug</Filter>
     </ClCompile>
     <ClCompile Include="Mouse.cpp">
-      <Filter>Исходные файлы\input</Filter>
+      <Filter>Sources\input</Filter>
     </ClCompile>
     <ClCompile Include="Keyboard.cpp">
-      <Filter>Исходные файлы\input</Filter>
+      <Filter>Sources\input</Filter>
     </ClCompile>
     <ClCompile Include="Application.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="Canvas.cpp">
-      <Filter>Исходные файлы\window</Filter>
+      <Filter>Sources\window</Filter>
     </ClCompile>
     <ClCompile Include="Window.cpp">
-      <Filter>Исходные файлы\window</Filter>
+      <Filter>Sources\window</Filter>
     </ClCompile>
     <ClCompile Include="WindowClass.cpp">
-      <Filter>Исходные файлы\window</Filter>
+      <Filter>Sources\window</Filter>
     </ClCompile>
     <ClCompile Include="CachedDC.cpp">
-      <Filter>Исходные файлы\window</Filter>
+      <Filter>Sources\window</Filter>
     </ClCompile>
     <ClCompile Include="CrtError.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="ErrorWithCode.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="Graphics.cpp">
-      <Filter>Исходные файлы</Filter>
+      <Filter>Sources</Filter>
     </ClCompile>
     <ClCompile Include="dxerr.cpp">
-      <Filter>Исходные файлы\debug</Filter>
+      <Filter>Sources\debug</Filter>
     </ClCompile>
     <ClCompile Include="DirectXError.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="DeviceRemovedError.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="DXDebugInfoManager.cpp">
-      <Filter>Исходные файлы\debug</Filter>
+      <Filter>Sources\debug</Filter>
     </ClCompile>
     <ClCompile Include="Error.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="DebugLayerMessage.cpp">
-      <Filter>Исходные файлы\exception</Filter>
+      <Filter>Sources\exception</Filter>
     </ClCompile>
     <ClCompile Include="InputLayout.cpp">
-      <Filter>Исходные файлы\bindable</Filter>
+      <Filter>Sources\bindable</Filter>
     </ClCompile>
     <ClCompile Include="Bindable.cpp">
-      <Filter>Исходные файлы\bindable</Filter>
+      <Filter>Sources\bindable</Filter>
     </ClCompile>
     <ClCompile Include="Drawable.cpp">
-      <Filter>Исходные файлы\drawable</Filter>
+      <Filter>Sources\drawable</Filter>
     </ClCompile>
     <ClCompile Include="TransformationBuffer.cpp">
-      <Filter>Исходные файлы\bindable</Filter>
+      <Filter>Sources\bindable</Filter>
     </ClCompile>
     <ClCompile Include="Box.cpp">
-      <Filter>Исходные файлы\drawable</Filter>
+      <Filter>Sources\drawable</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include=".clang-tidy" />
     <None Include="vcpkg.json" />
     <None Include="DXGetErrorDescription.inl">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </None>
     <None Include="DXGetErrorString.inl">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </None>
     <None Include="DXTrace.inl">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </None>
     <None Include=".gitignore" />
     <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="resource.h">
-      <Filter>Файлы заголовков</Filter>
+      <Filter>Headers</Filter>
     </ClInclude>
     <ClInclude Include="WinError.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="WinMsgFormatter.hpp">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </ClInclude>
     <ClInclude Include="Keyboard.hpp">
-      <Filter>Файлы заголовков\input</Filter>
+      <Filter>Headers\input</Filter>
     </ClInclude>
     <ClInclude Include="Mouse.hpp">
-      <Filter>Файлы заголовков\input</Filter>
+      <Filter>Headers\input</Filter>
     </ClInclude>
     <ClInclude Include="Console.hpp">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </ClInclude>
     <ClInclude Include="Application.hpp">
-      <Filter>Файлы заголовков</Filter>
+      <Filter>Headers</Filter>
     </ClInclude>
     <ClInclude Include="FrameTimer.hpp">
-      <Filter>Файлы заголовков</Filter>
+      <Filter>Headers</Filter>
     </ClInclude>
     <ClInclude Include="Canvas.hpp">
-      <Filter>Файлы заголовков\window</Filter>
+      <Filter>Headers\window</Filter>
     </ClInclude>
     <ClInclude Include="Window.hpp">
-      <Filter>Файлы заголовков\window</Filter>
+      <Filter>Headers\window</Filter>
     </ClInclude>
     <ClInclude Include="CachedDC.hpp">
-      <Filter>Файлы заголовков\window</Filter>
+      <Filter>Headers\window</Filter>
     </ClInclude>
     <ClInclude Include="WindowClass.hpp">
-      <Filter>Файлы заголовков\window</Filter>
+      <Filter>Headers\window</Filter>
     </ClInclude>
     <ClInclude Include="CrtError.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="ErrorWithCode.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="Graphics.hpp">
-      <Filter>Файлы заголовков</Filter>
+      <Filter>Headers</Filter>
     </ClInclude>
     <ClInclude Include="OptimisedBoostHeader.hpp">
-      <Filter>Файлы заголовков\lib</Filter>
+      <Filter>Headers\lib</Filter>
     </ClInclude>
     <ClInclude Include="OptimisedDirect3dHeader.hpp">
-      <Filter>Файлы заголовков\lib</Filter>
+      <Filter>Headers\lib</Filter>
     </ClInclude>
     <ClInclude Include="OptimisedGslheader.hpp">
-      <Filter>Файлы заголовков\lib</Filter>
+      <Filter>Headers\lib</Filter>
     </ClInclude>
     <ClInclude Include="OptimisedStlHeader.hpp">
-      <Filter>Файлы заголовков\lib</Filter>
+      <Filter>Headers\lib</Filter>
     </ClInclude>
     <ClInclude Include="OptimisedWindowsHeader.hpp">
-      <Filter>Файлы заголовков\lib</Filter>
+      <Filter>Headers\lib</Filter>
     </ClInclude>
     <ClInclude Include="dxerr.h">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </ClInclude>
     <ClInclude Include="DirectXError.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="DeviceRemovedError.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="DXDebugInfoManager.hpp">
-      <Filter>Файлы заголовков\debug</Filter>
+      <Filter>Headers\debug</Filter>
     </ClInclude>
     <ClInclude Include="Error.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="DebugLayerMessage.hpp">
-      <Filter>Файлы заголовков\exception</Filter>
+      <Filter>Headers\exception</Filter>
     </ClInclude>
     <ClInclude Include="SupportedShaderType.hpp">
-      <Filter>Файлы заголовков</Filter>
+      <Filter>Headers</Filter>
     </ClInclude>
     <ClInclude Include="Shader.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="InputLayout.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="IndexBuffer.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="ConstBuffer.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="VertexBuffer.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="SupportedTopologyType.hpp">
-      <Filter>Файлы заголовков</Filter>
+      <Filter>Headers</Filter>
     </ClInclude>
     <ClInclude Include="Topology.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="Bindable.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="Drawable.hpp">
-      <Filter>Файлы заголовков\drawable</Filter>
+      <Filter>Headers\drawable</Filter>
     </ClInclude>
     <ClInclude Include="TransformationBuffer.hpp">
-      <Filter>Файлы заголовков\bindable</Filter>
+      <Filter>Headers\bindable</Filter>
     </ClInclude>
     <ClInclude Include="Box.hpp">
-      <Filter>Файлы заголовков\drawable</Filter>
+      <Filter>Headers\drawable</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="GPU-Renderer.rc">
-      <Filter>Файлы ресурсов</Filter>
+      <Filter>Resources</Filter>
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
     <Image Include="app.ico">
-      <Filter>Файлы ресурсов</Filter>
+      <Filter>Resources</Filter>
     </Image>
   </ItemGroup>
   <ItemGroup>
     <FxCompile Include="VertexShader.hlsl">
-      <Filter>Шейдеры</Filter>
+      <Filter>Shaders</Filter>
     </FxCompile>
     <FxCompile Include="PixelShader.hlsl">
-      <Filter>Шейдеры</Filter>
+      <Filter>Shaders</Filter>
     </FxCompile>
   </ItemGroup>
 </Project>
