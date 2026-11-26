@@ -260,6 +260,9 @@
     <ClInclude Include="Box.hpp">
       <Filter>Headers\drawable</Filter>
     </ClInclude>
+    <ClInclude Include="DrawableBase.hpp">
+      <Filter>Headers\drawable</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="GPU-Renderer.rc">
