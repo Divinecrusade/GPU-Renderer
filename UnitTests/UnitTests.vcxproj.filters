@@ -56,6 +56,9 @@
     <ClCompile Include="..\Error.cpp">
       <Filter>Sources</Filter>
     </ClCompile>
+    <ClCompile Include="..\DebugLayerMessage.cpp">
+      <Filter>Sources</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
