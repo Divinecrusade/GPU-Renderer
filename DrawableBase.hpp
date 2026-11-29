@@ -7,12 +7,12 @@ namespace gpu_renderer {
 template<typename T>
 class DrawableBase : public Drawable {
  protected:
-  bool IsCommonInitialized() const noexcept
+  static bool IsCommonInitialized() noexcept
   {
     return !common_bindables_.empty();
   }
 
-  void AddCommonBindable(std::shared_ptr<Bindable> gfx_comp) noexcept
+  static void AddCommonBindable(std::shared_ptr<Bindable> gfx_comp) noexcept
   {
     common_bindables_.push_back(std::move(gfx_comp));
   }
