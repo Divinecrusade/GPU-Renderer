@@ -14,7 +14,7 @@ class TransformationBuffer : public Bindable {
 
  private:
   Drawable& parent_;
-  VertexConstBuffer<DirectX::XMMATRIX> vertex_const_buffer_;
+  static std::unique_ptr<VertexConstBuffer<DirectX::XMMATRIX>> vertex_const_buffer_;
 };
 }
 
